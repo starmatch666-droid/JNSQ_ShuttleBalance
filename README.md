@@ -8,6 +8,8 @@
   - 允许 SOCK `OV-100` 前/中/后机身表面贴附（`allowSrfAttach = 1`），方便挂载外储箱分离器。
   - 强化固推分离系统：`benjee10_SLS_BOLE_sepMotor` / `sepMotor1` 推力与 `SolidFuel` 翻倍；固推尾部 `Benjee10_SLS_boosterSepMotor` 提升至 `120 kN / 16 SolidFuel`（单根双机合计 `240 kN` 压制摆尾）；顶部 `PC_Nose` 调整至 `90 kN / 18 SolidFuel`（2.1m TweakScale `×1.4` 后为 `126 kN / 25.2`，与底部同步燃烧 ~1.3–1.5s）；歧管液压分离器 `radialDecoupler1-2` 弹射力提升至 `1200`。
   - 为原版大型固推（`Clydesdale`、`Thoroughbred`、`Pollux`、`MassiveBooster`）添加 B9PartSwitch **`推力曲线`** 切换器：支持 `平直推力 (原版)`、`STS 真实曲线 (Max-Q 凹谷)`、`线性递减 66% (Drop 66%)`、`线性递减 50% (Drop 50%)` 四种模式，默认保持原版平直以兼容既有飞船。
+  - JNSQ 2.7× 隔热瓦强化：将 `benjee10_shuttle_deltaWing` / `elevon1` / `elevon2` / `bodyFlap` / `rudder` 提升至 `maxTemp = 2700 K / skinMaxTemp = 3100 K`。
+  - 轨道器电力与续航强化：前机身电池 `150 → 600 EC`、中段货舱 `10 → 400 EC`，并将货舱 LFO 燃料电池优化为 `0.0000225 LF + 0.0000275 Ox → 1.5 EC/s`（满载可支撑约 37 坎星日）。
 - **`zz_ShuttleCustomEngines.cfg`**：
   - 克隆 `SSME_RS25_LH2`（基于原版 Vector 外形，适配液氢氧 LH2/O 与真实 RS-25D 参数，保留原版 `10.5°` 矢量摆角，并将 `gimbalResponseSpeed` 提升至 `25` 还原高速液压 TVC、消除 SRB 分离后偏航振铃）。
   - 克隆 `AJ10_190_Mono`（基于 `benjee10_AJ10_v2` 外形，使用单组元 `MonoPropellant` 的 OMS 引擎）。
