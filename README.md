@@ -11,6 +11,8 @@
 - **`zz_ShuttleCustomEngines.cfg`**：
   - 克隆 `SSME_RS25_LH2`（基于原版 Vector 外形，适配液氢氧 LH2/O 与真实 RS-25D 参数，保留原版 `10.5°` 矢量摆角，并将 `gimbalResponseSpeed` 提升至 `25` 还原高速液压 TVC、消除 SRB 分离后偏航振铃）。
   - 克隆 `AJ10_190_Mono`（基于 `benjee10_AJ10_v2` 外形，使用单组元 `MonoPropellant` 的 OMS 引擎）。
+- **`zz_MJ_AR202_ProbeCore.cfg`**：
+  - 将 `MechJeb 2 (AR202)` 径向控制器（`mumech_MJ2_AR202`）升级为全功能紧凑型无人核心（3 级 SAS、2.5 kN·m 三轴动量轮、内置 CommNet 天线、休眠模式、`100 EC` 电池），方便直接贴在航天飞机载荷/空间站舱段上使用。
 
 > 说明：原 `zz_OV100_Reviva_DE_MAS.cfg` 已升级并独立拆分至 **[OV100_MEDS_MAS_IVA](../OV100_MEDS_MAS_IVA)** 仓库，避免重复补丁冲突。
 
