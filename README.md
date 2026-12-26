@@ -9,7 +9,7 @@
   - 强化固推分离系统：`benjee10_SLS_BOLE_sepMotor` / `sepMotor1` 推力与 `SolidFuel` 翻倍；固推尾部 `Benjee10_SLS_boosterSepMotor` 提升至 `120 kN / 16 SolidFuel`（单根双机合计 `240 kN` 压制摆尾）；顶部 `PC_Nose` 调整至 `90 kN / 18 SolidFuel`（2.1m TweakScale `×1.4` 后为 `126 kN / 25.2`，与底部同步燃烧 ~1.3–1.5s）；歧管液压分离器 `radialDecoupler1-2` 弹射力提升至 `1200`。
   - 将 `benjee10_shuttle_midFuselage` 内置燃料电池改为真实液氢/液氧（`LqdHydrogen` / `Oxidizer`，`FlowMode = NO_FLOW`，输出 `1.5 EC/s`），并对内置低温罐设置零蒸发/零冷却耗电（模拟航天飞机 PRSD 专罐）。
 - **`zz_ShuttleCustomEngines.cfg`**：
-  - 克隆 `SSME_RS25_LH2`（基于原版 Vector 外形，适配液氢氧 LH2/O 与真实 RS-25D 参数，保留原版 `10.5°` 矢量摆角）。
+  - 克隆 `SSME_RS25_LH2`（基于原版 Vector 外形，适配液氢氧 LH2/O 与真实 RS-25D 参数，保留原版 `10.5°` 矢量摆角，并将 `gimbalResponseSpeed` 提升至 `25` 还原高速液压 TVC、消除 SRB 分离后偏航振铃）。
   - 克隆 `AJ10_190_Mono`（基于 `benjee10_AJ10_v2` 外形，使用单组元 `MonoPropellant` 的 OMS 引擎）。
 
 > 说明：原 `zz_OV100_Reviva_DE_MAS.cfg` 已升级并独立拆分至 **[OV100_MEDS_MAS_IVA](../OV100_MEDS_MAS_IVA)** 仓库，避免重复补丁冲突。
