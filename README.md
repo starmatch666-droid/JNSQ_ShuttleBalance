@@ -13,6 +13,8 @@
   - 克隆 `AJ10_190_Mono`（基于 `benjee10_AJ10_v2` 外形，使用单组元 `MonoPropellant` 的 OMS 引擎）。
 - **`zz_MJ_AR202_ProbeCore.cfg`**：
   - 将 `MechJeb 2 (AR202)` 径向控制器（`mumech_MJ2_AR202`）升级为全功能紧凑型无人核心（3 级 SAS、2.5 kN·m 三轴动量轮、内置 CommNet 天线、休眠模式、`100 EC` 电池），方便直接贴在航天飞机载荷/空间站舱段上使用。
+- **`zz_HT2_Camera_MAS_HullCam.cfg`**：
+  - 为 HabTech2 `IP-2 外部摄像头 & 照明组件`（`ht2_cameraMast`）补全 `MASCamera`、`JSIExternalCameraSelector` 与 `MuMechModuleHullCameraZoom`，与 `NeptuneCamera` 画中画小窗完美共存，实现座舱 MFD 投屏（随云台联动）与 HullCameraVDS 切换变焦。
 
 > 说明：原 `zz_OV100_Reviva_DE_MAS.cfg` 已升级并独立拆分至 **[OV100_MEDS_MAS_IVA](../OV100_MEDS_MAS_IVA)** 仓库，避免重复补丁冲突。
 
